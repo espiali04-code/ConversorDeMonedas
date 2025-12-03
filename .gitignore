@@ -1,0 +1,8 @@
+/.idea
+*.iml
+/out
+/build
+/target
+lib/*.jar
+config.properties
+.env
